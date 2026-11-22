@@ -1,0 +1,119 @@
+/* 1. Reset & Variables */
+:root {
+  --bg-color: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+/* 2. Card Container */
+.card {
+  background: var(--card-bg);
+  width: 100%;
+  max-width: 800px;
+  padding: 4rem;
+  border-radius: 50px;
+  box-shadow: 100px 300px 250px pink;
+  text-align: center;
+}
+
+/* 3. Profile Header */
+.avatar {
+  width: 250px;
+  height: 250px;
+  border-radius: 70%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid blue;
+}
+
+h1 {
+  font-size: 2.3rem;
+  margin-bottom: 0.25rem;
+  color: blue;
+}
+
+.role {
+  color: black;
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 0.75rem;
+}
+
+.bio {
+  color: black;
+  font-size: 0.95rem;
+  line-height: 2.5;
+  margin-bottom: 1.25rem;
+}
+
+/* 4. Skill Tags */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.skills span {
+  background: #eff6ff;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* 5. Action Links */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  
+}
+
+.btn {
+  display: block;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: black;
+  background: #f1f5f9;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-2px);
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background:pink;
+}
